@@ -1,0 +1,6 @@
+{
+  "name": "Moruya Eats",
+  "description": "Browse menu, order online, track delivery in real-time, and view shop details for Moruya Eats in Moruya, NSW.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
